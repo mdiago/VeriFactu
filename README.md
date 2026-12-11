@@ -42,6 +42,36 @@ Poder contrastar el desarrollo técnico con la realidad de la gestión contable 
 
 Gracias por compartir conocimiento, criterio y experiencia en cada etapa del proyecto.
 
+## Licencia / Licensing
+
+VeriFactu se distribuye bajo un modelo de licenciamiento dual (Dual Licensing).
+
+### Licencia de código abierto (AGPL-3.0)
+
+La biblioteca puede utilizarse, modificarse y distribuirse de conformidad con los términos de la GNU Affero General Public License, versión 3 (AGPL-3.0).
+
+Consulta el archivo [LICENSE](LICENSE) para conocer sus condiciones.
+
+### Licencia comercial
+
+Para desarrolladores y empresas que deseen integrar VeriFactu en aplicaciones propietarias o de código cerrado, Irene Solutions ofrece una licencia comercial.
+
+**Precio: 15 €/mes + IVA.**
+
+- Número ilimitado de emisores y clientes finales.
+- Número ilimitado de instalaciones y puestos de trabajo.
+- Número ilimitado de documentos procesados directamente mediante la biblioteca.
+- Modalidades VERI*FACTU y NO VERI*FACTU.
+- Actualizaciones, mantenimiento y soporte técnico.
+- Sin compromiso de permanencia.
+- Desarrollo y pruebas internas sin necesidad de contratar previamente la suscripción.
+
+Estas condiciones corresponden a la utilización directa de la biblioteca y no a la utilización de nuestra infraestructura API REST, que dispone de sus propias tarifas y condiciones.
+
+Consulta las [condiciones de la licencia comercial](COMMERCIAL-LICENSE.md).
+
+Para contratar la licencia comercial, contacta con nosotros en info@irenesolutions.com.
+
 ## Quickstart
 
 ### Instalar el paquete con el administrador de paquetes NuGet
